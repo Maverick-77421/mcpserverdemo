@@ -31,7 +31,7 @@ Add the following configuration to your `claude_desktop_config.json` file:
       "command": "uvx",
       "args": [
         "--from",
-        "git+https://github.com",
+        "git+https://github.com/Maverick-77421/mcpserverdemo.git",
         "mcp-server"
       ]
     }
